@@ -1,0 +1,8 @@
+{
+  "name": "leadgen-playbooks",
+  "description": "Nine outbound playbooks from leadgen.io as skills. Each one asks for your list builder, offer and sequencer, then pulls the leads, writes the copy and drafts the campaign.",
+  "version": "0.1.0",
+  "author": { "name": "Nick Abraham", "url": "https://leadgen.io" },
+  "homepage": "https://leadgen.io/playbooks",
+  "keywords": ["cold-email", "outbound", "lead-generation", "sales", "prospecting"]
+}

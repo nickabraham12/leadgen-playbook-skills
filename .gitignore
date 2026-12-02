@@ -1,0 +1,8 @@
+dist/
+outbound-profile.md
+master-leads.csv
+dnc.csv
+partner-tracker.csv
+*.pyc
+__pycache__/
+.DS_Store

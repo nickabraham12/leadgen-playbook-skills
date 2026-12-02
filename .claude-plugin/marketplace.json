@@ -1,0 +1,15 @@
+{
+  "name": "leadgen-playbooks",
+  "description": "Outbound playbooks from leadgen.io, packaged as skills.",
+  "owner": {
+    "name": "Nick Abraham",
+    "url": "https://leadgen.io"
+  },
+  "plugins": [
+    {
+      "name": "leadgen-playbooks",
+      "source": "./",
+      "description": "Nine outbound playbooks from leadgen.io as skills that work with any list builder and sequencer."
+    }
+  ]
+}
